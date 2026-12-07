@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+registros/
+datos/vision/imagenes/
+datos/vision/publicas/
+datos/vision/estres/
+datos/vision/realista/validacion/
+datos/vision/realista/prueba/
+datos/vision/recursos_realistas/sroie/
+modelos/*.pt
+modelos/vision_reforzado*
+modelos/vision_avance2.onnx
+modelos/*_historial.csv
+cloudflared*
+*.log
+.DS_Store
+# Fotos reales: pueden mostrar el interior de la casa; solo se publica el manifiesto
+datos/vision/fotos_reales/*/
+modelos/clasificador_vision_fotos.pt
+datos/vision/externos/
+modelos/vision_ajuste_real.pt
+modelos/vision_ajuste_real.onnx
