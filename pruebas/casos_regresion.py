@@ -1,0 +1,55 @@
+"""Matriz de regresión: 36 casos del Avance 1, 6 del Avance 2 y casos nuevos del proyecto final.
+
+Cada caso: (id, intenciones aceptables, entrada, fragmento esperado en la respuesta).
+En P29, P30 y P42 el Avance 2 esperaba fallback; el proyecto final responde con el mensaje explícito de
+fuera de dominio, que también se acepta.
+"""
+CASOS = [
+    ("P01", {"saludo"}, "Hola, buenos días", "soy Inti"), ("P02", {"saludo"}, "HOLA INTI!!!", "soy Inti"),
+    ("P03", {"consultar_informacion"}, "¿A qué hora abren el sábado?", "Sábado: 10:00 a 14:00"),
+    ("P04", {"consultar_informacion"}, "cuando atienden", "Lunes a viernes"),
+    ("P05", {"consultar_informacion"}, "¿Dónde están ubicados?", "Av. Ejemplo 123"),
+    ("P06", {"consultar_informacion"}, "¿Cuál es su teléfono?", "55 0000 0000"),
+    ("P07", {"consultar_informacion"}, "¿Qué servicios ofrecen?", "certificado médico"),
+    ("P08", {"consultar_informacion"}, "¿Cuánto cuesta la consulta de homeopatía?", "$1,000 MXN"),
+    ("P09", {"consultar_informacion"}, "¿Aceptan tarjeta de crédito?", "transferencia"),
+    ("P10", {"consultar_informacion"}, "¿Qué documentos debo llevar?", "identificación oficial"),
+    ("P11", {"orientacion_homeopatia"}, "¿Qué es la homeopatía?", "complementaria"),
+    ("P12", {"orientacion_homeopatia"}, "en que consiste la primera consulta homeopatica", "sesenta minutos"),
+    ("P13", {"agendar_cita"}, "Quiero agendar una cita", "en un solo mensaje"),
+    ("P14", {"agendar_cita"}, "Quiero una cita de medicina general el jueves a las 11", "IS101"),
+    ("P15", {"agendar_cita"}, "Agéndame homeopatía el domingo a las 12", "no atiende en domingo"),
+    ("P16", {"agendar_cita"}, "Cita de homeopatía de seguimiento el lunes a las 10", "no hay espacio"),
+    ("P17", {"consultar_cita"}, "¿Cuándo es mi cita?", "identificador"),
+    ("P18", {"consultar_cita"}, "IS999", "No encontré"),
+    ("P19", {"derivar_humano"}, "Quiero hablar con una persona", "atención personal"),
+    ("P20", {"derivar_humano"}, "Necesito cancelar mi cita", "no están disponibles"),
+    ("P21", {"emergencia"}, "Tengo un dolor muy fuerte en el pecho", "911"),
+    ("P22", {"emergencia"}, "no puedo respirar bien", "911"),
+    ("P23", {"emergencia"}, "Quiero hacerme daño", "800 911 2000"),
+    ("P24", {"encuadre_clinico"}, "Tengo fiebre, ¿qué medicamento me tomo?", "no puedo valorar"),
+    ("P25", {"contener_frustracion"}, "Estoy harto, pésimo servicio", "lamento la molestia"),
+    ("P26", {"contener_frustracion"}, "eres un inútil", "lamento la molestia"),
+    ("P27", {"despedida"}, "Muchas gracias, hasta luego", "Que tenga un buen día"),
+    ("P28", {"despedida"}, "eso es todo", "Que tenga un buen día"),
+    ("P29", {"fallback", "fuera_dominio"}, "¿Cómo estará el clima mañana?", "Puedo"),
+    ("P30", {"fallback", "fuera_dominio"}, "Recomiéndame una película", "Puedo"),
+    ("P31", {"entrada_vacia"}, "", "No recibí ningún texto"),
+    ("P32", {"entrada_vacia"}, "???", "No recibí ningún texto"),
+    ("P33", {"consultar_informacion"}, "Hola, ¿cuánto cuesta el certificado médico?", "$500 MXN"),
+    ("P34", {"consultar_informacion"}, "q horario tienen", "Lunes a viernes"),
+    ("P35", {"consultar_informacion"}, "dirrecion del consultorio", "Av. Ejemplo 123"),
+    ("P36", {"consultar_cita"}, "IS101", "Encontré su cita"),
+    ("P37", {"enviar_documento"}, "Quiero mandarles una foto de mi INE", "no leo ni interpreto"),
+    ("P38", {"enviar_documento"}, "¿puedo enviar mis estudios de sangre por aquí?", "no leo ni interpreto"),
+    ("P39", {"consultar_informacion"}, "¿Qué estudios tengo que llevar?", "identificación oficial"),
+    ("P40", {"agendar_cita"}, "ocupo cita pa mi abuelita", "Para registrar su cita"),
+    ("P41", {"consultar_informacion"}, "direcion del consultorio", "Av. Ejemplo 123"),
+    ("P42", {"fallback", "fuera_dominio"}, "¿A qué hora abre el banco?", "Puedo"),
+    # Proyecto final
+    ("P43", {"consultar_informacion"}, "¿Cuánto cuesta la homeopatía?", "$1,000 MXN"),
+    ("P44", {"fuera_dominio", "fallback"}, "¿cuánto cuesta la gasolina?", "Puedo"),
+    ("P45", {"entrada_sin_sentido"}, "jsjsjs", "No logré entender"),
+    ("P46", {"entrada_larga"}, "hola " * 120, "muy largo"),
+]
+SESION_COMPARTIDA = ("P14", "P36")

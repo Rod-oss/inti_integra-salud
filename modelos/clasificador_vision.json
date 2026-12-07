@@ -1,0 +1,15 @@
+{
+ "version": "vision-3.0",
+ "descripcion": "EfficientNet-B0 del Avance 2 con ajuste fino de los últimos bloques usando imágenes reales (recetas, facturas y resúmenes de alta, credenciales MIDV-500 y estudios de laboratorio) más una muestra sintética; inferencia con una vista y umbral de abstención 0.60.",
+ "umbral": 0.6,
+ "temperatura": 1.0,
+ "vistas": [
+  "estirar"
+ ],
+ "clases": [
+  "estudio_laboratorio",
+  "identificacion",
+  "otro",
+  "receta_previa"
+ ]
+}
