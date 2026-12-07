@@ -119,6 +119,14 @@ def enviar(texto="", imagen=None, opcion=None, etiqueta=None):
                                       "componente": res.get("componente"), "latencia": res.get("latencia_ms")})
 
 
+NOMBRE_COMPONENTE = {"nlp": "lenguaje natural", "vision": "visión", "seguridad": "capa de seguridad",
+                     "validacion": "validación", "agente": "agente"}
+NOMBRE_CLASE = {"estudio_laboratorio": "estudio de laboratorio", "identificacion": "identificación",
+                "receta_previa": "receta previa", "otro": "otro documento"}
+NOMBRE_DECISION = {"aceptar": "aceptada", "aclarar": "pide aclaración", "fuera_dominio": "fuera de dominio",
+                   "fallback": "sin intención clara"}
+
+
 def mostrar_traza(traza):
     filas = []
     for paso in traza:
@@ -129,14 +137,16 @@ def mostrar_traza(traza):
             filas.append(("Capa reactiva de seguridad", paso["resultado"] + (f" ({paso['regla']})" if paso.get("regla") else "")))
         elif c == "nlp":
             ev = paso["evidencia"]
-            filas.append(("Clasificador de intenciones", f"{paso['decision']} · {paso['intencion'] or '—'} · confianza {paso['confianza']:.2f}"
-                          .replace(" · ", ", ")))
-            filas.append(("Compuerta de dominio", f"motivo: {paso['motivo']}; palabras desconocidas: {', '.join(ev['desconocidos']) or 'ninguna'}"))
+            intencion = paso["intencion"] or "ninguna"
+            filas.append(("Clasificador de intenciones", f"decisión: {NOMBRE_DECISION.get(paso['decision'], paso['decision'])}; "
+                          f"intención: {intencion}; confianza {paso['confianza']:.2f}"))
+            filas.append(("Compuerta de dominio", f"motivo: {paso['motivo']}; raíces fuera del vocabulario: "
+                          f"{', '.join(ev['desconocidos']) or 'ninguna'}"))
             if paso.get("entidades"):
                 filas.append(("Entidades", ", ".join(f"{k}={v}" for k, v in paso["entidades"].items())))
         elif c == "vision":
             if "clase" in paso:
-                filas.append(("Clasificador visual", f"{paso['clase']}, confianza {paso['confianza']:.2f}"))
+                filas.append(("Clasificador visual", f"{NOMBRE_CLASE.get(paso['clase'], paso['clase'])}, confianza {paso['confianza']:.2f}"))
                 filas.append(("Calidad de la foto", f"brillo {paso['calidad']['brillo']}, nitidez {paso['calidad']['nitidez']}"
                               + (f", problemas: {', '.join(paso['calidad']['problemas'])}" if paso['calidad']['problemas'] else "")))
             else:
@@ -157,11 +167,11 @@ with st.sidebar:
     st.markdown(f"{'✅' if obj.get('cita_registrada') else '⬜'} Cita registrada")
     st.markdown(f"{'✅' if obj.get('identificacion_recibida') else '⬜'} Identificación recibida")
     if obj.get("documentos"):
-        st.caption("Documentos recibidos: " + ", ".join(d.replace("_", " ") for d in obj["documentos"]))
+        st.caption("Documentos recibidos: " + ", ".join(NOMBRE_CLASE.get(d, d.replace("_", " ")) for d in obj["documentos"]))
     st.divider()
     mostrar = st.toggle("Mostrar cómo decide Inti", value=True,
                         help="Muestra qué componente respondió cada mensaje y con qué confianza.")
-    if st.button("Nueva conversación", use_container_width=True):
+    if st.button("Nueva conversación", width="stretch"):
         llamar_api("/sesion/reiniciar", json={"session_id": st.session_state.session_id}, timeout=10)
         for k in ("session_id", "mensajes", "objetivo", "ultimo_error"):
             st.session_state.pop(k, None)
@@ -171,7 +181,7 @@ with st.sidebar:
     ejemplos = ["¿Cuál es su horario?", "¿Cuánto cuesta la homeopatía?", "Quiero una cita de medicina general el jueves a las 11",
                 "Quiero enviar mi identificación", "¿Cuánto cuesta la gasolina?", "Tengo fiebre, ¿qué me tomo?"]
     for e in ejemplos:
-        if st.button(e, key=f"ej_{e}", use_container_width=True):
+        if st.button(e, key=f"ej_{e}", width="stretch"):
             enviar(e)
             st.rerun()
     st.divider()
@@ -204,7 +214,7 @@ with tab_chat:
                         enviar(opcion=b["intencion"], etiqueta=b["etiqueta"])
                         st.rerun()
             if m["rol"] == "assistant" and mostrar and m.get("traza"):
-                with st.expander(f"Cómo decidió Inti · {m.get('componente')} · {m.get('latencia')} ms".replace(" · ", ", ")):
+                with st.expander(f"Cómo decidió Inti: {NOMBRE_COMPONENTE.get(m.get('componente'), m.get('componente'))}, {m.get('latencia')} ms"):
                     mostrar_traza(m["traza"])
     if st.session_state.ultimo_error:
         if st.button("Reintentar conexión"):
@@ -224,7 +234,7 @@ with tab_como:
     st.subheader("Arquitectura")
     ruta_diag = os.path.join(RAIZ, "docs", "arquitectura_final.png")
     if os.path.exists(ruta_diag):
-        st.image(ruta_diag, use_container_width=True)
+        st.image(ruta_diag, width="stretch")
     st.markdown("""
 **Flujo de cada mensaje**
 
@@ -250,8 +260,8 @@ with tab_monitor:
         if met["acciones"]:
             st.caption("Acciones del agente desde el último reinicio")
             st.bar_chart(pd.Series(met["acciones"]).sort_values(ascending=False))
-        st.caption(f"Sesiones activas: {met['sesiones_activas']} · Errores HTTP 4xx: {met['http_4xx']} · 5xx: {met['http_5xx']} · "
-                   f"Tiempo activo: {met['tiempo_activo_s']} s".replace(" · ", ". "))
+        st.caption(f"Sesiones activas: {met['sesiones_activas']}. Errores HTTP 4xx: {met['http_4xx']}. 5xx: {met['http_5xx']}. "
+                   f"Tiempo activo: {met['tiempo_activo_s']} s")
 
 with tab_etica:
     st.subheader("Uso responsable")

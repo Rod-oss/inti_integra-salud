@@ -4,7 +4,7 @@ Proyecto académico de la Maestría en Inteligencia Artificial, asignatura Desar
 
 > Todos los datos del consultorio, las frases y los documentos son ficticios y se usan solo con fines académicos. Inti identifica el tipo de documento, pero no lee ni interpreta su contenido, no diagnostica y no recomienda tratamientos.
 
-**Aplicación publicada:** `URL_DE_STREAMLIT` (se actualiza al desplegar)
+**Aplicación publicada:** https://inti-integra-salud.streamlit.app/
 
 ## Avances
 
