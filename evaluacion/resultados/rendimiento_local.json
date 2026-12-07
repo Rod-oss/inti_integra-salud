@@ -1,0 +1,46 @@
+{
+ "url": "http://127.0.0.1:5077",
+ "arranque_carga_modelos_s": 1.12,
+ "memoria_mb_tras_carga": 281.80078125,
+ "texto_secuencial": {
+  "n": 60,
+  "hilos": 1,
+  "p50_ms": 9.8,
+  "p95_ms": 12.6,
+  "max_ms": 26.1,
+  "media_ms": 10.2,
+  "errores": 0,
+  "throughput_rps": 97.6
+ },
+ "imagen_secuencial": {
+  "n": 30,
+  "hilos": 1,
+  "p50_ms": 51.7,
+  "p95_ms": 65.4,
+  "max_ms": 72.2,
+  "media_ms": 52.8,
+  "errores": 0,
+  "throughput_rps": 18.9
+ },
+ "texto_concurrente_10": {
+  "n": 100,
+  "hilos": 10,
+  "p50_ms": 132.4,
+  "p95_ms": 188.3,
+  "max_ms": 234.9,
+  "media_ms": 130.5,
+  "errores": 0,
+  "throughput_rps": 74.5
+ },
+ "imagen_concurrente_5": {
+  "n": 30,
+  "hilos": 5,
+  "p50_ms": 139.9,
+  "p95_ms": 185.0,
+  "max_ms": 200.7,
+  "media_ms": 138.2,
+  "errores": 0,
+  "throughput_rps": 35.0
+ },
+ "memoria_mb_final": 561.16015625
+}

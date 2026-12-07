@@ -1,0 +1,9 @@
+{
+ "vistas": [
+  "estirar"
+ ],
+ "umbral": 0.4,
+ "epocas": 4,
+ "imagenes_reales": 1150,
+ "fotos_celular": 0
+}

@@ -1,0 +1,10 @@
+{
+ "avance2": {
+  "temperatura": 0.65,
+  "umbral": 0.71
+ },
+ "reforzado": {
+  "temperatura": 0.8,
+  "umbral": 0.7
+ }
+}

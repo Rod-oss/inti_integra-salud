@@ -1,0 +1,15 @@
+﻿modelo,subconjunto,n,accuracy,f1_macro,cobertura,accuracy_aceptadas,error_silencioso,predicciones
+avance2 (1 vista),recetas reales (sin no recetas ni dudosas),110,0.418,0.197,0.409,0.333,0.273,"{'otro': 58, 'receta_previa': 46, 'estudio_laboratorio': 6}"
+avance2 (1 vista),recetas dudosas,4,0.0,0.0,0.5,0.0,0.5,"{'otro': 3, 'estudio_laboratorio': 1}"
+avance2 (1 vista),no recetas del conjunto de recetas,15,0.733,0.282,0.467,1.0,0.0,"{'otro': 11, 'estudio_laboratorio': 3, 'receta_previa': 1}"
+avance2 (1 vista),facturas de hospital (otro),150,0.0,0.0,0.933,0.0,0.933,{'receta_previa': 150}
+avance2 (1 vista),resúmenes de alta (otro),150,0.0,0.0,0.987,0.0,0.987,{'receta_previa': 150}
+avance2 (1 vista),credenciales MIDV500 (identificacion),300,0.62,0.191,0.327,0.735,0.087,"{'identificacion': 186, 'otro': 97, 'receta_previa': 11, 'estudio_laboratorio': 6}"
+avance2 (1 vista),reportes de laboratorio reales (estudio),425,0.395,0.142,0.292,0.508,0.144,"{'estudio_laboratorio': 168, 'receta_previa': 120, 'identificacion': 80, 'otro': 57}"
+final vigente (2 vistas),recetas reales (sin no recetas ni dudosas),110,0.345,0.171,0.309,0.235,0.236,"{'otro': 70, 'receta_previa': 38, 'estudio_laboratorio': 2}"
+final vigente (2 vistas),recetas dudosas,4,0.0,0.0,0.25,0.0,0.25,{'otro': 4}
+final vigente (2 vistas),no recetas del conjunto de recetas,15,0.667,0.267,0.467,1.0,0.0,"{'otro': 10, 'receta_previa': 3, 'estudio_laboratorio': 2}"
+final vigente (2 vistas),facturas de hospital (otro),150,0.007,0.007,0.58,0.0,0.58,"{'receta_previa': 149, 'otro': 1}"
+final vigente (2 vistas),resúmenes de alta (otro),150,0.0,0.0,0.993,0.0,0.993,{'receta_previa': 150}
+final vigente (2 vistas),credenciales MIDV500 (identificacion),300,0.607,0.189,0.28,0.774,0.063,"{'identificacion': 182, 'otro': 103, 'receta_previa': 9, 'estudio_laboratorio': 6}"
+final vigente (2 vistas),reportes de laboratorio reales (estudio),425,0.334,0.125,0.209,0.281,0.151,"{'estudio_laboratorio': 142, 'otro': 123, 'receta_previa': 119, 'identificacion': 41}"

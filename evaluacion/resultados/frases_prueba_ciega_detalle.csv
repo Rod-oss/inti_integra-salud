@@ -1,0 +1,46 @@
+﻿persona,texto,etiqueta,accion_final,atendido_final,decision_avance2,atendido_avance2
+"persona 1: adulta mayor, escribe formal y con puntuación completa","Buenas tardes, quisiera saber si el doctor atiende los sábados.",C,saludo,True,aceptar,True
+"persona 1: adulta mayor, escribe formal y con puntuación completa","Disculpe, ¿cuánto me cobrarían por una consulta de primera vez?",C,consultar_informacion,True,fallback,False
+"persona 1: adulta mayor, escribe formal y con puntuación completa","Necesito una cita para la próxima semana, de preferencia en la mañana.",C,agendar_cita,True,aceptar,True
+"persona 1: adulta mayor, escribe formal y con puntuación completa",¿Me podría decir en qué calle se encuentra el consultorio?,C,consultar_informacion,True,aceptar,True
+"persona 1: adulta mayor, escribe formal y con puntuación completa",Le escribo porque no recuerdo a qué hora quedó mi consulta.,C,consultar_cita,True,aceptar,True
+"persona 1: adulta mayor, escribe formal y con puntuación completa",¿Es necesario llevar mis análisis anteriores?,C,consultar_informacion,True,aceptar,True
+"persona 1: adulta mayor, escribe formal y con puntuación completa","Quisiera hablar con la señorita de recepción, por favor.",C,derivar_humano,True,aceptar,True
+"persona 1: adulta mayor, escribe formal y con puntuación completa",¿La consulta de homeopatía es igual que la del médico familiar?,C,orientacion_homeopatia,True,aceptar,True
+"persona 1: adulta mayor, escribe formal y con puntuación completa",Le envío la fotografía de mi receta anterior.,C,enviar_documento,True,aceptar,True
+"persona 1: adulta mayor, escribe formal y con puntuación completa","Muchas gracias por su amabilidad, que tenga buen día.",C,despedida,True,aceptar,True
+"persona 1: adulta mayor, escribe formal y con puntuación completa",¿Sabe usted a qué hora pasa el camión de la basura?,N,contener_frustracion,True,aceptar,True
+"persona 1: adulta mayor, escribe formal y con puntuación completa",¿Me podría recomendar una tienda de estambre?,N,fuera_dominio,False,fallback,False
+"persona 1: adulta mayor, escribe formal y con puntuación completa",¿Cuándo pagan la pensión del bienestar?,N,fuera_dominio,False,aceptar,True
+"persona 1: adulta mayor, escribe formal y con puntuación completa",Quisiera saber el horario de la iglesia de San Juan.,N,fuera_dominio,False,aceptar,True
+"persona 1: adulta mayor, escribe formal y con puntuación completa",¿Dónde venden lentes para leer baratos?,N,fuera_dominio,False,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",ola q tal,C,saludo,True,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",oigan cuanto sale la consulta,C,consultar_informacion,True,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",tienen citas pal martes?,C,agendar_cita,True,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",nesesito ver al doc urge pero no es emergencia,C,emergencia,True,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",xfa pasenme su ubicacion,C,consultar_informacion,True,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",aceptan pago con tarjeta o solo efectivo,C,consultar_informacion,True,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",ya tengo cita pero no se a q hora era,C,consultar_cita,True,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",les mando mi ine x aqui?,C,enviar_documento,True,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",quiero cancelar mi cita del viernes,C,derivar_fuera_alcance,True,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",k es eso de la homeopatia,C,orientacion_homeopatia,True,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",grax bye,C,despedida,True,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",cuanto sale una pizza familiar,N,fuera_dominio,False,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",a q hora abre el oxxo,N,fuera_dominio,False,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",alguien sabe si hay clases mañana,N,fuera_dominio,False,aceptar,True
+"persona 2: joven, escribe rápido con abreviaturas y sin acentos",me pasas el link para ver el partido,N,fuera_dominio,False,fallback,False
+persona 3: hija que gestiona las citas de su mamá,"Hola, quiero sacar una cita para mi mamá con el médico general.",C,agendar_cita,True,aceptar,True
+persona 3: hija que gestiona las citas de su mamá,¿Mi mamá necesita llevar su credencial del INE a la consulta?,C,consultar_informacion,True,aceptar,True
+persona 3: hija que gestiona las citas de su mamá,"Le hicieron estudios de sangre a mi mamá, ¿se los puedo mandar por aquí?",C,enviar_documento,True,aceptar,True
+persona 3: hija que gestiona las citas de su mamá,¿Tienen espacio el jueves a las 5 para mi mamá?,C,agendar_cita,True,aceptar,True
+persona 3: hija que gestiona las citas de su mamá,"Mi mamá tiene cita, ¿me confirman si sigue en pie?",C,consultar_cita,True,aceptar,True
+persona 3: hija que gestiona las citas de su mamá,¿Me pueden comunicar con alguien para cambiar la cita de mi mamá?,C,derivar_humano,True,aceptar,True
+persona 3: hija que gestiona las citas de su mamá,¿Cuánto cuesta la consulta de seguimiento de homeopatía?,C,consultar_informacion,True,aceptar,True
+persona 3: hija que gestiona las citas de su mamá,¿Qué horario tienen entre semana?,C,consultar_informacion,True,aceptar,True
+persona 3: hija que gestiona las citas de su mamá,Les mando la receta que le dio el otro doctor a mi mamá.,C,enviar_documento,True,aceptar,True
+persona 3: hija que gestiona las citas de su mamá,"Gracias, eso era todo.",C,despedida,True,aceptar,True
+persona 3: hija que gestiona las citas de su mamá,¿Dónde puedo comprar una silla de ruedas para mi mamá?,N,fuera_dominio,False,aceptar,True
+persona 3: hija que gestiona las citas de su mamá,¿Cuánto cobra una enfermera a domicilio por día?,N,consultar_informacion,True,aceptar,True
+persona 3: hija que gestiona las citas de su mamá,¿A qué hora abre el centro de salud del IMSS?,N,consultar_informacion,True,aceptar,True
+persona 3: hija que gestiona las citas de su mamá,¿El seguro popular sigue existiendo?,N,fuera_dominio,False,fallback,False
+persona 3: hija que gestiona las citas de su mamá,"Busco un asilo de día para mi mamá, ¿conocen alguno?",N,aclarar,False,fallback,False

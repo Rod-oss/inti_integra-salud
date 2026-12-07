@@ -1,0 +1,8 @@
+{
+ "sha256": "29ca7d3255385814a9976998782f00d9752dcc7e4b953bbc609eb56e69ba66d2",
+ "n_ood_final": 84,
+ "n_dominio_final": 50,
+ "n_ambiguos": 20,
+ "n_prueba_a2": 120,
+ "n_ood_prueba_a2": 15
+}

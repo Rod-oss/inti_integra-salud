@@ -1,0 +1,17 @@
+﻿vistas,umbral_cv,subconjunto,n,accuracy,f1_macro,cobertura,accuracy_aceptadas,error_silencioso,predicciones
+1 vista,0.4,todas,1150,0.987,0.98,0.996,0.988,0.012,"{'estudio_laboratorio': 421, 'otro': 312, 'identificacion': 299, 'receta_previa': 118}"
+1 vista,0.4,credenciales_midv500,300,0.997,0.499,0.993,0.997,0.003,"{'identificacion': 299, 'receta_previa': 1}"
+1 vista,0.4,facturas_hospital,150,1.0,1.0,1.0,1.0,0.0,{'otro': 150}
+1 vista,0.4,laboratorio_real,425,0.991,0.332,0.998,0.993,0.007,"{'estudio_laboratorio': 421, 'otro': 3, 'receta_previa': 1}"
+1 vista,0.4,no_recetas_kaggle,15,0.467,0.318,0.867,0.385,0.533,"{'receta_previa': 8, 'otro': 7}"
+1 vista,0.4,recetas_dudosas,4,0.0,0.0,1.0,0.0,1.0,{'otro': 4}
+1 vista,0.4,recetas_reales,110,0.982,0.495,1.0,0.982,0.018,"{'receta_previa': 108, 'otro': 2}"
+1 vista,0.4,resumenes_alta,150,1.0,1.0,1.0,1.0,0.0,{'otro': 150}
+2 vistas,0.4,todas,1150,0.984,0.976,0.999,0.984,0.016,"{'estudio_laboratorio': 422, 'otro': 311, 'identificacion': 297, 'receta_previa': 120}"
+2 vistas,0.4,credenciales_midv500,300,0.99,0.332,1.0,0.99,0.01,"{'identificacion': 297, 'receta_previa': 2, 'otro': 1}"
+2 vistas,0.4,facturas_hospital,150,1.0,1.0,1.0,1.0,0.0,{'otro': 150}
+2 vistas,0.4,laboratorio_real,425,0.993,0.498,0.998,0.993,0.007,"{'estudio_laboratorio': 422, 'otro': 3}"
+2 vistas,0.4,no_recetas_kaggle,15,0.333,0.25,1.0,0.333,0.667,"{'receta_previa': 10, 'otro': 5}"
+2 vistas,0.4,recetas_dudosas,4,0.0,0.0,1.0,0.0,1.0,{'otro': 4}
+2 vistas,0.4,recetas_reales,110,0.982,0.495,1.0,0.982,0.018,"{'receta_previa': 108, 'otro': 2}"
+2 vistas,0.4,resumenes_alta,150,1.0,1.0,1.0,1.0,0.0,{'otro': 150}

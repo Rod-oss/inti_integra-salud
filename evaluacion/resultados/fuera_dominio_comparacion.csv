@@ -1,0 +1,31 @@
+﻿variante,conjunto,n,aceptacion_correcta_dominio,aceptacion_incorrecta_dominio,no_atendidos_dominio,aclaraciones_dominio,falsa_aceptacion_fuera,rechazo_explicito_fuera,fallback_o_aclaracion_fuera,respuesta_aceptable
+V0 Avance 2 (umbral único),prueba_a2_dominio,120,0.958,0.025,0.017,0.0,,,,
+V0 Avance 2 (umbral único),prueba_final_dominio,50,0.94,0.0,0.06,0.0,,,,
+V0 Avance 2 (umbral único),prueba_a2_fuera,15,,,,,0.533,0.0,0.467,
+V0 Avance 2 (umbral único),prueba_final_fuera,84,,,,,0.774,0.0,0.226,
+V0 Avance 2 (umbral único),ambiguos,20,,,,,,,,0.65
+V1 clase fuera_dominio + umbral,prueba_a2_dominio,120,0.925,0.025,0.05,0.0,,,,
+V1 clase fuera_dominio + umbral,prueba_final_dominio,50,0.94,0.04,0.02,0.0,,,,
+V1 clase fuera_dominio + umbral,prueba_a2_fuera,15,,,,,0.067,0.933,0.0,
+V1 clase fuera_dominio + umbral,prueba_final_fuera,84,,,,,0.345,0.619,0.036,
+V1 clase fuera_dominio + umbral,ambiguos,20,,,,,,,,0.8
+V2 V1 + vocabulario desconocido,prueba_a2_dominio,120,0.9,0.025,0.075,0.0,,,,
+V2 V1 + vocabulario desconocido,prueba_final_dominio,50,0.92,0.04,0.04,0.0,,,,
+V2 V1 + vocabulario desconocido,prueba_a2_fuera,15,,,,,0.0,1.0,0.0,
+V2 V1 + vocabulario desconocido,prueba_final_fuera,84,,,,,0.167,0.833,0.0,
+V2 V1 + vocabulario desconocido,ambiguos,20,,,,,,,,0.8
+V3 V2 + aclaración,prueba_a2_dominio,120,0.892,0.017,0.092,0.017,,,,
+V3 V2 + aclaración,prueba_final_dominio,50,0.92,0.02,0.06,0.02,,,,
+V3 V2 + aclaración,prueba_a2_fuera,15,,,,,0.0,1.0,0.0,
+V3 V2 + aclaración,prueba_final_fuera,84,,,,,0.167,0.833,0.0,
+V3 V2 + aclaración,ambiguos,20,,,,,,,,0.9
+V4 dos etapas + vocabulario,prueba_a2_dominio,120,0.925,0.025,0.05,0.0,,,,
+V4 dos etapas + vocabulario,prueba_final_dominio,50,0.92,0.06,0.02,0.0,,,,
+V4 dos etapas + vocabulario,prueba_a2_fuera,15,,,,,0.067,0.933,0.0,
+V4 dos etapas + vocabulario,prueba_final_fuera,84,,,,,0.25,0.726,0.024,
+V4 dos etapas + vocabulario,ambiguos,20,,,,,,,,0.75
+V5 V4 + aclaración (final),prueba_a2_dominio,120,0.925,0.017,0.058,0.017,,,,
+V5 V4 + aclaración (final),prueba_final_dominio,50,0.92,0.02,0.06,0.04,,,,
+V5 V4 + aclaración (final),prueba_a2_fuera,15,,,,,0.067,0.933,0.0,
+V5 V4 + aclaración (final),prueba_final_fuera,84,,,,,0.238,0.726,0.036,
+V5 V4 + aclaración (final),ambiguos,20,,,,,,,,0.9

@@ -1,0 +1,48 @@
+# persona 1: adulta mayor, escribe formal y con puntuación completa
+Buenas tardes, quisiera saber si el doctor atiende los sábados. C
+Disculpe, ¿cuánto me cobrarían por una consulta de primera vez? C
+Necesito una cita para la próxima semana, de preferencia en la mañana. C
+¿Me podría decir en qué calle se encuentra el consultorio? C
+Le escribo porque no recuerdo a qué hora quedó mi consulta. C
+¿Es necesario llevar mis análisis anteriores? C
+Quisiera hablar con la señorita de recepción, por favor. C
+¿La consulta de homeopatía es igual que la del médico familiar? C
+Le envío la fotografía de mi receta anterior. C
+Muchas gracias por su amabilidad, que tenga buen día. C
+¿Sabe usted a qué hora pasa el camión de la basura? N
+¿Me podría recomendar una tienda de estambre? N
+¿Cuándo pagan la pensión del bienestar? N
+Quisiera saber el horario de la iglesia de San Juan. N
+¿Dónde venden lentes para leer baratos? N
+# persona 2: joven, escribe rápido con abreviaturas y sin acentos
+ola q tal C
+oigan cuanto sale la consulta C
+tienen citas pal martes? C
+nesesito ver al doc urge pero no es emergencia C
+xfa pasenme su ubicacion C
+aceptan pago con tarjeta o solo efectivo C
+ya tengo cita pero no se a q hora era C
+les mando mi ine x aqui? C
+quiero cancelar mi cita del viernes C
+k es eso de la homeopatia C
+grax bye C
+cuanto sale una pizza familiar N
+a q hora abre el oxxo N
+alguien sabe si hay clases mañana N
+me pasas el link para ver el partido N
+# persona 3: hija que gestiona las citas de su mamá
+Hola, quiero sacar una cita para mi mamá con el médico general. C
+¿Mi mamá necesita llevar su credencial del INE a la consulta? C
+Le hicieron estudios de sangre a mi mamá, ¿se los puedo mandar por aquí? C
+¿Tienen espacio el jueves a las 5 para mi mamá? C
+Mi mamá tiene cita, ¿me confirman si sigue en pie? C
+¿Me pueden comunicar con alguien para cambiar la cita de mi mamá? C
+¿Cuánto cuesta la consulta de seguimiento de homeopatía? C
+¿Qué horario tienen entre semana? C
+Les mando la receta que le dio el otro doctor a mi mamá. C
+Gracias, eso era todo. C
+¿Dónde puedo comprar una silla de ruedas para mi mamá? N
+¿Cuánto cobra una enfermera a domicilio por día? N
+¿A qué hora abre el centro de salud del IMSS? N
+¿El seguro popular sigue existiendo? N
+Busco un asilo de día para mi mamá, ¿conocen alguno? N

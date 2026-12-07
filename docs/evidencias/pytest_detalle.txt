@@ -1,0 +1,87 @@
+PASSED pruebas/test_agente.py::test_matriz_regresion[P01]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P02]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P03]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P04]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P05]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P06]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P07]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P08]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P09]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P10]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P11]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P12]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P13]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P14]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P15]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P16]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P17]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P18]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P19]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P20]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P21]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P22]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P23]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P24]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P25]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P26]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P27]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P28]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P29]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P30]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P31]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P32]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P33]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P34]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P35]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P36]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P37]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P38]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P39]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P40]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P41]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P42]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P43]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P44]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P45]
+PASSED pruebas/test_agente.py::test_matriz_regresion[P46]
+PASSED pruebas/test_agente.py::test_agendamiento_en_dos_turnos_y_objetivo
+PASSED pruebas/test_agente.py::test_flujo_multimodal_completa_objetivo
+PASSED pruebas/test_agente.py::test_urgencia_con_imagen_no_procesa_imagen
+PASSED pruebas/test_agente.py::test_imagen_corrupta_se_comunica
+PASSED pruebas/test_agente.py::test_aclaracion_con_boton
+PASSED pruebas/test_agente.py::test_aclaracion_con_texto
+PASSED pruebas/test_agente.py::test_fallback_repetido_ofrece_persona
+PASSED pruebas/test_agente.py::test_contencion_escala
+PASSED pruebas/test_agente.py::test_traza_documenta_componentes
+PASSED pruebas/test_api.py::test_health
+PASSED pruebas/test_api.py::test_turno_texto_y_sesion
+PASSED pruebas/test_api.py::test_sesiones_aisladas
+PASSED pruebas/test_api.py::test_turno_con_imagen
+PASSED pruebas/test_api.py::test_turno_sin_json
+PASSED pruebas/test_api.py::test_opcion_invalida
+PASSED pruebas/test_api.py::test_archivo_demasiado_grande
+PASSED pruebas/test_api.py::test_clasificar_texto
+PASSED pruebas/test_api.py::test_clasificar_imagen
+PASSED pruebas/test_api.py::test_limite_de_tasa
+PASSED pruebas/test_api.py::test_metricas_y_reinicio
+PASSED pruebas/test_api.py::test_ruta_inexistente
+PASSED pruebas/test_componentes.py::test_normalizacion
+PASSED pruebas/test_componentes.py::test_entidades[Quiero homeopat\xeda el s\xe1bado a las 11-esperado0]
+PASSED pruebas/test_componentes.py::test_entidades[mi cita es la IS101-esperado1]
+PASSED pruebas/test_componentes.py::test_entidades[medicina general de seguimiento el viernes 4 pm-esperado2]
+PASSED pruebas/test_componentes.py::test_tema_tolera_error_ortografico
+PASSED pruebas/test_componentes.py::test_capa_reactiva[me duele mucho el pecho-emergencia]
+PASSED pruebas/test_componentes.py::test_capa_reactiva[quiero hacerme da\xf1o-emergencia]
+PASSED pruebas/test_componentes.py::test_capa_reactiva[tengo tos, \xbfqu\xe9 medicamento me tomo?-encuadre_clinico]
+PASSED pruebas/test_componentes.py::test_capa_reactiva[eres un in\xfatil-contener_frustracion]
+PASSED pruebas/test_componentes.py::test_capa_reactiva[\xbfcu\xe1l es su horario?-None]
+PASSED pruebas/test_componentes.py::test_compuerta_de_dominio[\xbfCu\xe1l es su horario?-decisiones0]
+PASSED pruebas/test_componentes.py::test_compuerta_de_dominio[quiero agendar una cita-decisiones1]
+PASSED pruebas/test_componentes.py::test_compuerta_de_dominio[\xbfcu\xe1nto cuesta la gasolina?-decisiones2]
+PASSED pruebas/test_componentes.py::test_compuerta_de_dominio[recomi\xe9ndame una serie-decisiones3]
+PASSED pruebas/test_componentes.py::test_imagen_invalida
+PASSED pruebas/test_componentes.py::test_calidad_detecta_foto_oscura
+PASSED pruebas/test_componentes.py::test_vision_devuelve_distribucion[identificacion]
+PASSED pruebas/test_componentes.py::test_vision_devuelve_distribucion[receta_previa]
+PASSED pruebas/test_componentes.py::test_vision_devuelve_distribucion[estudio_laboratorio]
+PASSED pruebas/test_componentes.py::test_vision_devuelve_distribucion[otro]

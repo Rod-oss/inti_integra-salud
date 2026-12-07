@@ -1,0 +1,16 @@
+﻿modelo,conjunto,configuracion,n,accuracy,f1_macro,cobertura,accuracy_aceptadas,error_silencioso,ece,recall_estudio_laboratorio,recall_identificacion,recall_otro,recall_receta_previa
+avance2,sintetica,"sin calibrar, umbral 0.60",200,1.0,1.0,0.985,1.0,0.0,0.051,1.0,1.0,1.0,1.0
+avance2,sintetica,"calibrado T=0.65, umbral 0.71",200,1.0,1.0,0.99,1.0,0.0,0.015,1.0,1.0,1.0,1.0
+avance2,estres,"sin calibrar, umbral 0.60",120,0.9,0.898,0.708,0.953,0.033,0.203,0.967,1.0,0.967,0.667
+avance2,estres,"calibrado T=0.65, umbral 0.71",120,0.9,0.898,0.742,0.955,0.033,0.083,0.967,1.0,0.967,0.667
+avance2,realista,"sin calibrar, umbral 0.60",106,0.698,0.689,0.528,0.857,0.075,0.175,0.52,0.92,0.742,0.6
+avance2,realista,"calibrado T=0.65, umbral 0.71",106,0.698,0.689,0.575,0.803,0.113,0.141,0.52,0.92,0.742,0.6
+reforzado,sintetica,"sin calibrar, umbral 0.60",200,0.995,0.995,0.96,1.0,0.0,0.073,1.0,1.0,0.98,1.0
+reforzado,sintetica,"calibrado T=0.8, umbral 0.7",200,0.995,0.995,0.955,1.0,0.0,0.041,1.0,1.0,0.98,1.0
+reforzado,estres,"sin calibrar, umbral 0.60",120,0.95,0.95,0.833,0.96,0.033,0.189,0.967,1.0,0.967,0.867
+reforzado,estres,"calibrado T=0.8, umbral 0.7",120,0.95,0.95,0.8,0.979,0.017,0.127,0.967,1.0,0.967,0.867
+reforzado,realista,"sin calibrar, umbral 0.60",106,0.613,0.605,0.472,0.64,0.17,0.123,0.4,0.76,0.613,0.68
+reforzado,realista,"calibrado T=0.8, umbral 0.7",106,0.613,0.605,0.425,0.689,0.132,0.121,0.4,0.76,0.613,0.68
+final (avance2 + 2 vistas),sintetica,umbral 0.60,200,1.0,1.0,0.985,1.0,0.0,0.051,1.0,1.0,1.0,1.0
+final (avance2 + 2 vistas),estres,umbral 0.60,120,0.9,0.898,0.708,0.953,0.033,0.203,0.967,1.0,0.967,0.667
+final (avance2 + 2 vistas),realista,umbral 0.60,106,0.726,0.716,0.5,0.925,0.038,0.154,0.6,0.96,0.774,0.56
